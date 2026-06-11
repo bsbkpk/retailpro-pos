@@ -1,0 +1,6 @@
+{
+  "name": "RetailPro POS",
+  "description": "A modern, professional point of sale system for retail store management, featuring dashboard analytics, inventory tracking, and integrated barcode scanning.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
